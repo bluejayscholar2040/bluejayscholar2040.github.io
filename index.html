@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jerry Williams | IT and Networking Portfolio">
+<title>Jerry Williams | IT Portfolio</title>
+
+<style>
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+nav a {
+    margin-left: 16px;
+    color: #cbd5e1;
+}
+
+a { color: #7dd3fc; }
+
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 24px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 72px);
+    line-height: 1.1;
+    margin: 12px 0;
+    color: white;
+}
+
+h2 { color: white; }
+
+header p {
+    max-width: 700px;
+    font-size: 19px;
+    color: #cbd5e1;
+}
+
+.accent { color: #7dd3fc; }
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 32px 24px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #162235;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 26px;
+}
+
+.card h3 { color: white; }
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #7dd3fc;
+    color: #0b1220;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #162235;
+    border: 1px solid #334155;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 36px 20px;
+    border-top: 1px solid #334155;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <strong>JerryLab</strong>
+    <div>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+    </div>
+</nav>
+
+<header>
+    <span class="accent">IT SUPPORT & NETWORKING</span>
+    <h1>Jerry Williams</h1>
+    <p>Operations professional building practical
+    skills in IT support, networking, system
+    administration, and AI-assisted automation.</p>
+    <a class="button" href="https://github.com/bluejayscholar2040/JerryLab">
+        Explore JerryLab
+    </a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Based in Orlando, Florida, I bring experience
+    in operations management, software support,
+    and technical troubleshooting. I am expanding
+    my technical knowledge through hands-on
+    projects and CompTIA Network+ preparation.</p>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Network Diagnostics</h3>
+            <p>Analyzed network connectivity,
+            DNS resolution, routing, subnetting,
+            and network performance.</p>
+            <a href="https://github.com/bluejayscholar2040/JerryLab/tree/main/Network-Diagnostics">
+                View project
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>SSH Remote Access</h3>
+            <p>Established and tested remote
+            administration between Android
+            and macOS using SSH.</p>
+            <a href="https://github.com/bluejayscholar2040/JerryLab/tree/main/SSH-Lab">
+                View project
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Mobile Networking</h3>
+            <p>Configured an Android device
+            as a portable networking workstation
+            using Termux.</p>
+            <a href="https://github.com/bluejayscholar2040/JerryLab/tree/main/Mobile-Networking">
+                View project
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Python Network Automation</h3>
+            <p>Implemented and tested an
+            AI-assisted Python tool that automates
+            connectivity tests, DNS lookups,
+            and diagnostic reporting.</p>
+            <a href="https://github.com/bluejayscholar2040/JerryLab/tree/main/Python-Automation">
+                View source and documentation
+            </a>
+        </article>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <span>IT Troubleshooting</span>
+        <span>TCP/IP</span>
+        <span>DNS</span>
+        <span>SSH</span>
+        <span>macOS</span>
+        <span>Android Termux</span>
+        <span>Python</span>
+        <span>GitHub</span>
+        <span>AI-Assisted Development</span>
+        <span>Technical Documentation</span>
+    </div>
+</section>
+
+<section>
+    <h2>Professional Development</h2>
+    <p>Currently preparing for CompTIA Network+
+    (N10-009) while developing hands-on networking,
+    automation, and system administration experience.</p>
+</section>
+
+<footer>
+    Jerry Williams | Orlando, Florida
+    <br>
+    <a href="https://github.com/bluejayscholar2040">
+        GitHub Profile
+    </a>
+</footer>
+
+</body>
+</html>
